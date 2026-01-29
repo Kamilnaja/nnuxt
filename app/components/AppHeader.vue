@@ -1,5 +1,5 @@
 <template>
-  <div>Header</div>
+  <h1>App header</h1>
 </template>
 
 <script setup lang="ts"></script>

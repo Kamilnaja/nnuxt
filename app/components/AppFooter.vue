@@ -1,7 +1,7 @@
 <template>
-  <div>
+  <footer>
     <h2>Footer</h2>
-  </div>
+  </footer>
 </template>
 
 <script setup lang="ts"></script>
