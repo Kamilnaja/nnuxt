@@ -1,0 +1,13 @@
+.elements-wrapper {
+  padding-top: 24px;
+  display: flex;
+  gap: 16px;
+  list-style-type: none;
+  padding-left: 0;
+
+  .element {
+    width: 200px;
+    border: 4px solid #580101;
+    border-radius: 8px;
+  }
+}

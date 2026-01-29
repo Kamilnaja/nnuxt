@@ -1,0 +1,9 @@
+[
+  { "name": "Resistor", "img": "/img/opornik.jpg", "id": "1" },
+  {
+    "name": "Transistor",
+    "img": "/img/tranzystor.jpg",
+    "id": "2"
+  },
+  { "name": "Capacitor", "img": "/img/kondensator.jpg", "id": "3" }
+]
